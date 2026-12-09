@@ -10,3 +10,11 @@ and accompanying documentation.
 Each component is distributed under its respective license.
 Please refer to the license and copyright notices included with
 the source materials.
+
+## Third-party data
+
+LAPIS Cloud uses the unmodified DB-IP IP to City Lite database to estimate
+approximate locations for client connection requests.
+
+- [IP Geolocation by DB-IP](https://db-ip.com), licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
